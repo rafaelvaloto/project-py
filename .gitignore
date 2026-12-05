@@ -1,4 +1,27 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.venv/
+
+# Python bytecode and test/tool caches
 __pycache__/
 *.pyc
-.venv/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# Test and build output
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# IDE and operating system files
+.idea/
+.DS_Store
+Thumbs.db
+*.log
